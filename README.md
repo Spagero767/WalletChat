@@ -1,4 +1,5 @@
-# WalletChat
+npm install @reown/appkit @reown/appkit-adapter-wagmi wagmi viem @tanstack/react-query
+⠦# WalletChat
 
 WalletChat is a secure, end-to-end encrypted wallet-to-wallet messaging application built with modern web technologies. It demonstrates how to build a decentralized chat application where user identity is tied to their crypto wallet address.
 
